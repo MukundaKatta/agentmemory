@@ -10,7 +10,8 @@
       "window_start": "2026-05-26T14:00:00Z",
       "submit_url": "https://lablab.ai/ai-hackathons/anthropic-ai-hackathon",
       "status": "scheduled-by-dedicated-routine",
-      "_note": "Has its own dedicated routine trig_011ZbNLEYyz6j5sjpAJLUcEZ; this manifest entry is informational only."
+      "_note": "Has its own dedicated routine trig_011ZbNLEYyz6j5sjpAJLUcEZ; this manifest entry is informational only.",
+      "_submission": "agentmemory v0.2.0 (npm); watcher on claude.ai routines paused since 2026-05-17, needs manual resume"
     },
     {
       "key": "gcp-rapid-agent",
@@ -20,7 +21,9 @@
       "deadline": "2026-06-11T21:00:00Z",
       "window_start": "2026-05-05T00:00:00Z",
       "submit_url": "https://rapid-agent.devpost.com/",
-      "status": "active"
+      "status": "submitted",
+      "_submission": "Multiple: ragvitals, gemini-connector-agent, gemini-data-agent, gemini-eval-agent, gemini-ops-agent, gemini-pipeline-agent, gemini-search-agent, gemini-trace-agent, gemini-elastic-agent (9 total)",
+      "_submitted_at": "2026-05-15 through 2026-05-22"
     },
     {
       "key": "devnetwork-ai-ml",
@@ -29,7 +32,14 @@
       "deadline": "2026-05-28T23:59:00Z",
       "window_start": "2026-05-11T00:00:00Z",
       "submit_url": "https://devnetwork-ai-ml-hack-2026.devpost.com/",
-      "status": "active"
+      "status": "submitted",
+      "_submitted_projects": [
+        "agent-safety-mcp",
+        "agent-stack: six MCP-agent reliability primitives",
+        "GeminiLens",
+        "GeminiLens: Gemini Agent Observability on TrueFoundry"
+      ],
+      "_submitted_at": "2026-05-19"
     },
     {
       "key": "global-mcp-descope",
@@ -78,7 +88,9 @@
       "deadline": "2026-06-15T23:59:00Z",
       "window_start": "2026-05-01T00:00:00Z",
       "submit_url": "https://splunk.devpost.com/",
-      "status": "active"
+      "status": "submitted",
+      "_submission": "GeminiLens for Splunk Agentic Ops (Observability track) + gemini-splunk-agent + gemini-splunk-security-agent + gemini-splunk-devx-agent (4 total)",
+      "_submitted_at": "2026-05-18 through 2026-05-22"
     },
     {
       "key": "openai-open-model",
@@ -97,7 +109,9 @@
       "deadline": "2026-06-15T23:59:00Z",
       "window_start": "2026-05-01T00:00:00Z",
       "submit_url": "https://devpost.com/c/ai-ml",
-      "status": "active"
+      "status": "submitted",
+      "_submission": "protocol-sift-agent (forensic IR agent with self-correction)",
+      "_submitted_at": "2026-05-18"
     },
     {
       "key": "uipath-agenthack",
@@ -106,7 +120,9 @@
       "deadline": "2026-06-30T23:59:00Z",
       "window_start": "2026-05-01T00:00:00Z",
       "submit_url": "https://www.prnewswire.com/in/news-releases/uipath-launches-global-agenthack-2026-at-devcon-bengaluru-302773236.html",
-      "status": "active"
+      "status": "submitted-with-eligibility-risk",
+      "_submission": "agent-stack (eligibility risk: orchestration layer not on UiPath Platform per Final Reminder rule; expect first-round DQ)",
+      "_submitted_at": "2026-05-21"
     },
     {
       "key": "mega-agentathon",
@@ -124,7 +140,41 @@
       "deadline": "2026-05-29T23:59:00Z",
       "window_start": "2026-05-01T00:00:00Z",
       "submit_url": "https://devpost.com/c/ai-ml",
-      "status": "active"
+      "status": "active",
+      "_note": "Brief drafted for mcp-stack; only 4 of 14 promised servers actually exist. Decide before May 29 deadline."
+    },
+    {
+      "key": "xprize-build-with-gemini",
+      "name": "Build with Gemini XPRIZE Hackathon",
+      "file": "xprize-build-with-gemini.md",
+      "deadline": "2026-08-17T23:59:00Z",
+      "window_start": "2026-05-19T00:00:00Z",
+      "finals_date": "2026-09-25",
+      "submit_url": "https://www.geminixprize.com/",
+      "prize_pool_usd": 2000000,
+      "status": "scouted",
+      "_note": "Startup competition, not a demo hackathon. Requires real users + real revenue in 90 days. See full brief in xprize-build-with-gemini.md."
+    },
+    {
+      "key": "locus-paygentic-4",
+      "name": "Locus' Paygentic Hackathon #4 (Devfolio)",
+      "file": null,
+      "deadline": "2026-05-25T23:59:00Z",
+      "window_start": "2026-05-19T00:00:00Z",
+      "submit_url": "https://paygentic-week4.devfolio.co/",
+      "status": "submitted",
+      "_submission": "AgentLeash \u2014 token + dollar caps, vendor allowlist, audit trail for money-making agents",
+      "_submitted_at": "2026-05-21"
+    },
+    {
+      "key": "bright-data-web-data-unlocked",
+      "name": "Bright Data Web Data UNLOCKED Hackathon (lablab)",
+      "file": null,
+      "deadline": "2026-05-31T23:59:00Z",
+      "window_start": "2026-05-25T00:00:00Z",
+      "submit_url": "https://lablab.ai/ai-hackathons/brightdata-ai-agents-web-data-hackathon",
+      "status": "scouted",
+      "_note": "On-site SF May 30-31 at Web Data Loft (625 2nd St) first-come-first-serve. Online judged in same pool. birddog v0.2.0 is natural fit. RSVP via Joanna at lablab if going on-site."
     }
   ]
 }
