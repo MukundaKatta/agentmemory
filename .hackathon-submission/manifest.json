@@ -9,9 +9,9 @@
       "deadline": "2026-06-03T05:00:00Z",
       "window_start": "2026-05-26T14:00:00Z",
       "submit_url": "https://lablab.ai/ai-hackathons/anthropic-ai-hackathon",
-      "status": "scheduled-by-dedicated-routine",
-      "_note": "Has its own dedicated routine trig_011ZbNLEYyz6j5sjpAJLUcEZ; this manifest entry is informational only.",
-      "_submission": "agentmemory v0.2.0 (npm); watcher on claude.ai routines paused since 2026-05-17, needs manual resume"
+      "status": "needs-verification",
+      "_note": "VERIFIED 2026-05-24: submit_url points to the 2023 Anthropic lablab.ai recap (no 2026 event found). Routine trig_011ZbNLEYyz6j5sjpAJLUcEZ was paused since 2026-05-17. No agentmemory team registered at that URL. Check if a new 2026 Anthropic hackathon exists on lablab.ai before window_start date.",
+      "_submission": "agentmemory v0.2.0 on npm (@mukundakatta/agentmemory); local is v0.3.0 — publish v0.3.0 before submitting"
     },
     {
       "key": "gcp-rapid-agent",
