@@ -141,22 +141,26 @@
       "name": "Mega Agent-A-Thon",
       "file": "mega-agentathon.md",
       "deadline": "2026-06-14T23:59:00Z",
-      "window_start": "2026-05-01T00:00:00Z",
-      "submit_url": "https://devpost.com/c/ai-ml",
-      "status": "active",
-      "_submission": "agent-pipeline — 5-package mukundakatta agent-stack (fit+guard+vet+cast+snap) wired into a research agent. 16 tests, offline stub mode.",
+      "window_start": "2026-06-04T00:00:00Z",
+      "submit_url": "https://mega-agent-a-thon.devpost.com/",
+      "status": "ineligible-solo",
+      "_submission": "agent-pipeline (built and ready at https://github.com/MukundaKatta/agent-pipeline)",
       "_repo": "https://github.com/MukundaKatta/agent-pipeline",
-      "_note": "Needs Devpost project creation + submit before June 14."
+      "_note": "INELIGIBLE: requires team of 2-3 members. Solo submission not accepted. Skip unless a teammate joins."
     },
     {
       "key": "international-ai-agents",
       "name": "International AI Agents Hackathon",
       "file": "international-ai-agents.md",
-      "deadline": "2026-05-29T23:59:00Z",
-      "window_start": "2026-05-01T00:00:00Z",
-      "submit_url": "https://devpost.com/c/ai-ml",
-      "status": "active",
-      "_note": "All 14 packages verified live on npm 2026-05-24. Brief complete. Needs Devpost project creation + submit before May 29."
+      "deadline": "2026-05-29T10:00:00Z",
+      "window_start": "2026-05-07T00:00:00Z",
+      "submit_url": "https://ai-agents-hackathon1.devpost.com/",
+      "status": "submitted",
+      "_submission": "mcp-stack — 14 production-ready MCP servers (auth, storage, scheduler, validator, search, notification, cache, logger, rate-limiter, transformer, monitor, config, audit, gateway), all on npm + MCP Registry",
+      "_repo": "https://github.com/MukundaKatta/mcp-stack",
+      "_devpost": "https://devpost.com/software/mcp-stack",
+      "_submitted_at": "2026-05-24",
+      "_note": "GDoc field filled with GitHub repo URL; judges may want a proper pitch deck GDoc before May 29 deadline."
     },
     {
       "key": "xprize-build-with-gemini",
@@ -187,11 +191,13 @@
       "file": null,
       "deadline": "2026-05-27T23:59:00Z",
       "window_start": "2026-05-01T00:00:00Z",
-      "submit_url": "https://devpost.com/",
-      "status": "active",
+      "submit_url": "https://mod-tools-migration.devpost.com/",
+      "status": "submitted",
       "_submission": "mod-triage-bot — Devvit app: rule-based AI classifier for Reddit mod queues, custom post dashboard, Redis audit log",
       "_repo": "https://github.com/MukundaKatta/mod-triage-bot",
-      "_note": "Needs: Reddit login via devvit login, playtest on sandbox sub, demo recording, Devpost project creation"
+      "_devpost": "https://devpost.com/software/mod-triage-bot",
+      "_submitted_at": "2026-05-24",
+      "_note": "Reddit username field set to MukundaKatta; developers.reddit.com app page needs update after devvit login + playtest. Can edit until May 27."
     },
     {
       "key": "bright-data-web-data-unlocked",
