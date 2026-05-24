@@ -45,12 +45,12 @@
       "key": "global-mcp-descope",
       "name": "Global MCP Hackathon (Descope)",
       "file": "global-mcp-descope.md",
-      "deadline": "2026-06-30T23:59:00Z",
-      "_note": "Deadline TBD; using June 30 as a placeholder.",
-      "window_start": "2026-05-01T00:00:00Z",
+      "deadline": "2025-09-10T23:59:00Z",
+      "_note": "VERIFIED CLOSED 2026-05-24: ran Aug 12 – Sep 10, 2025 on HackerEarth. Manifest was stale with wrong year. Projects were not submitted.",
+      "window_start": "2025-08-12T00:00:00Z",
       "submit_url": "https://globalmcphackathon.com/",
-      "status": "active",
-      "_submissions": [
+      "status": "closed-missed",
+      "_submissions_planned": [
         "mcp-stack (14 utility MCP servers, all in official Registry)",
         "descope-mcp (Descope auth MCP server — sponsor-aligned, 15 tests)"
       ],
@@ -73,12 +73,12 @@
       "key": "aws-datadog-genai",
       "name": "AWS + Datadog Generative AI Hackathon 2026",
       "file": "aws-datadog-genai.md",
-      "deadline": "2026-06-30T23:59:00Z",
-      "_note": "Deadline TBD; placeholder.",
-      "window_start": "2026-05-01T00:00:00Z",
+      "deadline": "2026-02-20T19:00:00Z",
+      "_note": "VERIFIED CLOSED 2026-05-24: was a one-day in-person-only event at AWS SF Loft on Feb 20, 2026 (9am-7pm PT). No online track. bedrock-rag-watchdog was built for it but event ended before submission.",
+      "window_start": "2026-02-20T17:00:00Z",
       "submit_url": "https://events.datadoghq.com/events/aws-generative-ai-hackathon-challenge-2026/",
-      "status": "active",
-      "_submission": "bedrock-rag-watchdog — 5-dim RAG drift monitor on Bedrock AgentCore + Datadog metrics + incident creation. 17 tests.",
+      "status": "closed-inperson-only",
+      "_submission_planned": "bedrock-rag-watchdog — 5-dim RAG drift monitor on Bedrock AgentCore + Datadog metrics + incident creation. 17 tests.",
       "_repo": "https://github.com/MukundaKatta/bedrock-rag-watchdog"
     },
     {
@@ -206,10 +206,23 @@
       "deadline": "2026-05-31T23:59:00Z",
       "window_start": "2026-05-25T00:00:00Z",
       "submit_url": "https://lablab.ai/ai-hackathons/brightdata-ai-agents-web-data-hackathon",
-      "status": "scouted",
-      "_note": "On-site SF May 30-31 at Web Data Loft (625 2nd St) first-come-first-serve. Online judged in same pool. birddog v0.2.0 is natural fit. RSVP via Joanna at lablab if going on-site.",
+      "status": "active",
+      "_note": "On-site SF May 30-31 at Web Data Loft (625 2nd St) first-come-first-serve. Online judged in same pool. Window opens 2026-05-25T00:00:00Z. Submit via lablab.ai when open.",
+      "_submission": "birddog v0.2.0 — leash for AI scraping agents; domain allowlist, per-domain rate caps, JSONL audit, Streamlit dashboard, Bright Data Web Unlocker + SERP API integration",
+      "_repo": "https://github.com/MukundaKatta/birddog",
       "_demo_url": "https://birddog-demo-1030412920700.us-central1.run.app",
       "_demo_deployed": "2026-05-24"
+    },
+    {
+      "key": "dwny-2026",
+      "name": "DeveloperWeek New York 2026 Hackathon",
+      "file": null,
+      "deadline": "2026-06-10T23:59:00Z",
+      "window_start": "2026-05-25T00:00:00Z",
+      "submit_url": "https://dwny-2026-hackathon.devpost.com/",
+      "status": "active",
+      "_note": "Hybrid online+in-person (TWA Hotel June 9-10). Online open May 25-June 10. Nimble sponsor challenge: 'Build an Agentic App That Sees the Live Web' — $750 total prizes (1st: $500+$500 credits, 2nd: $250+$250). birddog is a natural fit for Nimble track.",
+      "_submission_candidate": "birddog — agentic scraping leash with domain allowlist, rate caps, JSONL audit + Streamlit dashboard; swap proxy layer from Bright Data to Nimble for this track"
     }
   ]
 }
