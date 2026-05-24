@@ -49,7 +49,15 @@
       "_note": "Deadline TBD; using June 30 as a placeholder.",
       "window_start": "2026-05-01T00:00:00Z",
       "submit_url": "https://globalmcphackathon.com/",
-      "status": "active"
+      "status": "active",
+      "_submissions": [
+        "mcp-stack (14 utility MCP servers, all in official Registry)",
+        "descope-mcp (Descope auth MCP server — sponsor-aligned, 15 tests)"
+      ],
+      "_repos": [
+        "https://github.com/MukundaKatta/mcp-stack",
+        "https://github.com/MukundaKatta/descope-mcp"
+      ]
     },
     {
       "key": "aws-ai-agent-global",
@@ -69,7 +77,9 @@
       "_note": "Deadline TBD; placeholder.",
       "window_start": "2026-05-01T00:00:00Z",
       "submit_url": "https://events.datadoghq.com/events/aws-generative-ai-hackathon-challenge-2026/",
-      "status": "active"
+      "status": "active",
+      "_submission": "bedrock-rag-watchdog — 5-dim RAG drift monitor on Bedrock AgentCore + Datadog metrics + incident creation. 17 tests.",
+      "_repo": "https://github.com/MukundaKatta/bedrock-rag-watchdog"
     },
     {
       "key": "aws-ai-league",
@@ -79,7 +89,9 @@
       "_note": "Championship 2026 dates TBD; using late August placeholder.",
       "window_start": "2026-05-15T00:00:00Z",
       "submit_url": "https://aws.amazon.com/about-aws/whats-new/2025/11/ai-league-2026-championship/",
-      "status": "active"
+      "status": "active",
+      "_submission": "bedrock-rag-watchdog — SageMaker embedding fine-tune (Model Customization track) + Bedrock AgentCore drift monitor (Agentic AI track). Two tracks, one coherent project. 23 tests.",
+      "_repo": "https://github.com/MukundaKatta/bedrock-rag-watchdog"
     },
     {
       "key": "splunk-agentic-ops",
@@ -141,7 +153,7 @@
       "window_start": "2026-05-01T00:00:00Z",
       "submit_url": "https://devpost.com/c/ai-ml",
       "status": "active",
-      "_note": "Brief drafted for mcp-stack; only 4 of 14 promised servers actually exist. Decide before May 29 deadline."
+      "_note": "All 14 packages verified live on npm 2026-05-24. Brief complete. Needs Devpost project creation + submit before May 29."
     },
     {
       "key": "xprize-build-with-gemini",
@@ -167,6 +179,18 @@
       "_submitted_at": "2026-05-21"
     },
     {
+      "key": "reddit-mod-tools",
+      "name": "Reddit Mod Tools Hackathon 2026",
+      "file": null,
+      "deadline": "2026-05-27T23:59:00Z",
+      "window_start": "2026-05-01T00:00:00Z",
+      "submit_url": "https://devpost.com/",
+      "status": "active",
+      "_submission": "mod-triage-bot — Devvit app: rule-based AI classifier for Reddit mod queues, custom post dashboard, Redis audit log",
+      "_repo": "https://github.com/MukundaKatta/mod-triage-bot",
+      "_note": "Needs: Reddit login via devvit login, playtest on sandbox sub, demo recording, Devpost project creation"
+    },
+    {
       "key": "bright-data-web-data-unlocked",
       "name": "Bright Data Web Data UNLOCKED Hackathon (lablab)",
       "file": null,
@@ -174,7 +198,9 @@
       "window_start": "2026-05-25T00:00:00Z",
       "submit_url": "https://lablab.ai/ai-hackathons/brightdata-ai-agents-web-data-hackathon",
       "status": "scouted",
-      "_note": "On-site SF May 30-31 at Web Data Loft (625 2nd St) first-come-first-serve. Online judged in same pool. birddog v0.2.0 is natural fit. RSVP via Joanna at lablab if going on-site."
+      "_note": "On-site SF May 30-31 at Web Data Loft (625 2nd St) first-come-first-serve. Online judged in same pool. birddog v0.2.0 is natural fit. RSVP via Joanna at lablab if going on-site.",
+      "_demo_url": "https://birddog-demo-1030412920700.us-central1.run.app",
+      "_demo_deployed": "2026-05-24"
     }
   ]
 }
