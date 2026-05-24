@@ -160,7 +160,8 @@
       "_repo": "https://github.com/MukundaKatta/mcp-stack",
       "_devpost": "https://devpost.com/software/mcp-stack",
       "_submitted_at": "2026-05-24",
-      "_note": "GDoc field filled with GitHub repo URL; judges may want a proper pitch deck GDoc before May 29 deadline."
+      "_gdoc": "https://docs.google.com/document/d/1XMRtlLJGNTjF4Q5m2k3gpwVE0rM6TSgeI4IqgEE9Jiw/edit",
+      "_note": "GDoc created 2026-05-24 with pitch deck (5 slides: problem/solution/how-it-works/impact/code-evidence) and added as second Devpost link. ACTION REQUIRED: open GDoc and set share to 'Anyone with the link can view' before May 29 deadline."
     },
     {
       "key": "xprize-build-with-gemini",
