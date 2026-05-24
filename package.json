@@ -1,6 +1,6 @@
 {
   "name": "@mukundakatta/agentmemory",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Honest pull-model alternative to Anthropic Dreaming. Time-bucketed episodic store + on-demand summarizer for LLM agents. Reversible deletes, no silent context injection, no background consolidation. Includes Postgres adapter and Claude demo.",
   "type": "module",
   "main": "./src/index.js",
@@ -18,7 +18,7 @@
     "LICENSE"
   ],
   "scripts": {
-    "test": "node --test tests/test.js",
+    "test": "node --test tests/test.js tests/examples.test.js",
     "test:postgres": "node --test tests/postgres.test.js",
     "test:all": "node --test tests/"
   },

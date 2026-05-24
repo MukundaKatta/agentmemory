@@ -3,7 +3,7 @@
 Honest pull-model memory for LLM agents. The open-source alternative to background-consolidation systems like Anthropic Dreaming, with a different shape: nothing happens in the background, every retrieval shows its work, and deletes are real deletes.
 
 [![npm](https://img.shields.io/npm/v/%40mukundakatta%2Fagentmemory?style=flat-square&label=npm&color=D4A853)](https://www.npmjs.com/package/@mukundakatta/agentmemory)
-[![tests](https://img.shields.io/badge/tests-23%2F23-brightgreen?style=flat-square)](#testing)
+[![tests](https://img.shields.io/badge/tests-25%2F25-brightgreen?style=flat-square)](#testing)
 [![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 
 ## Why this exists
@@ -137,6 +137,60 @@ agentmemory pairs cleanly with the existing zero-dep agent stack:
 | [`@mukundakatta/agentvet`](https://www.npmjs.com/package/@mukundakatta/agentvet) | Tool arg validation before execution. |
 | [`@mukundakatta/agentcast`](https://www.npmjs.com/package/@mukundakatta/agentcast) | Structured output enforcer. Use to make the summarizer return JSON when needed. |
 
+## Visible retrieval demo
+
+Two runnable demos that need no API key and no network. They print every
+retrieval block (event id, timestamp, similarity score) and prove the two
+honesty properties from the design rules.
+
+```bash
+node examples/visible_retrieval_demo.js
+node examples/vs_background_consolidator.js
+```
+
+The first script is a 5-turn mock agent loop. On every turn it prints the
+exact memory it pulled, summarizes via a local echo "LLM", and times the
+retrieval. On turn 3 the user asks the agent to forget one event, and turn
+4 re-queries the same topic to prove the forgotten event does not come
+back. A small slice of the transcript:
+
+```
+TURN 2
+USER: And what was the caching layer plan?
+
+  RETRIEVED (query="cache layer plan with Redis") [3 item(s)]:
+    - e_2  ts=2026-05-20T09:15:00Z  score=1.000  "Use Redis as the cache layer with a 5 minute TTL."
+    - e_6  ts=2026-05-24T16:14:03Z  score=0.333  "Which database did we pick again?"
+    - e_1  ts=2026-05-20T09:00:00Z  score=0.272  "I prefer Postgres for the new project, skip Mongo."
+  RETRIEVAL LATENCY: 0.03 ms
+
+----------------------------------------------------------------
+TURN 3 (forget request)
+USER: Forget the cache-layer note (event e_2).
+  forget(e_2) => true
+  (Real delete: no tombstone, no derived artifact.)
+----------------------------------------------------------------
+TURN 4 (reversibility check)
+USER: Remind me of the cache plan.
+
+  RETRIEVED (after forget) [3 item(s)]:
+    - e_6  ts=2026-05-24T16:14:03Z  score=0.333  "Which database did we pick again?"
+    - e_1  ts=2026-05-20T09:00:00Z  score=0.272  "I prefer Postgres for the new project, skip Mongo."
+    - e_3  ts=2026-05-20T09:45:00Z  score=0.000  "Security review must happen before deploy."
+
+  Forgotten event e_2 re-appeared? false
+```
+
+The second script runs the same input stream through a "sham" background
+consolidator that folds every 3 turns into one summary string, and through
+agentmemory side by side. The sham consolidator demonstrates three failure
+modes agentmemory does not share: `forget()` is a no-op once the trace has
+been baked into the summary, retrievals return an opaque blob with no event
+ids, and the source bytes are not guaranteed to survive consolidation.
+
+Source: [`examples/visible_retrieval_demo.js`](examples/visible_retrieval_demo.js)
+and [`examples/vs_background_consolidator.js`](examples/vs_background_consolidator.js).
+
 ## End-to-end Claude demo
 
 A small runnable demo wires `EpisodicStore`, `OnDemandSummarizer`, and the Anthropic SDK together:
@@ -172,17 +226,18 @@ Peer dependency: `npm install pg`.
 ## Testing
 
 ```bash
-npm test            # in-memory store + summarizer + drift (23 tests)
+npm test            # in-memory store + summarizer + drift + example smoke (25 tests)
 npm run test:postgres   # Postgres adapter (skipped unless DATABASE_URL set)
 npm run test:all    # everything
 ```
 
-23 in-memory tests + 9 Postgres tests, all passing. Tests cover:
+25 in-memory tests + 9 Postgres tests, all passing. Tests cover:
 
 - EpisodicStore: append, embed, retrieve (cosine + keyword fallback), filters (session, time, kind), deleteEvent, deleteSession, deleteOlderThan, sessions
 - OnDemandSummarizer: requires LLM, empty-events shortcut, prompt structure, summary trim, custom system prompt
 - MemoryDriftWatcher: cold-start, stable scores, drop alert, sliding window, reset
 - Integration: end-to-end flow + drift watcher catching memory-quality decay
+- Example smoke: `visible_retrieval_demo.js` and `vs_background_consolidator.js` end-to-end, with assertions on the retrieved blocks, the forget round-trip, and the three sham failure modes
 
 ## License
 
