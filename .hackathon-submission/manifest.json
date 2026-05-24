@@ -9,8 +9,8 @@
       "deadline": "2026-06-03T05:00:00Z",
       "window_start": "2026-05-26T14:00:00Z",
       "submit_url": "https://lablab.ai/ai-hackathons/anthropic-ai-hackathon",
-      "status": "needs-verification",
-      "_note": "VERIFIED 2026-05-24: submit_url points to the 2023 Anthropic lablab.ai recap (no 2026 event found). Routine trig_011ZbNLEYyz6j5sjpAJLUcEZ was paused since 2026-05-17. No agentmemory team registered at that URL. Check if a new 2026 Anthropic hackathon exists on lablab.ai before window_start date.",
+      "status": "no-event-found",
+      "_note": "VERIFIED 2026-05-24 (re-checked): lablab.ai search for 'anthropic' returns only tutorials, no hackathon. submit_url points to 2023 recap. No 2026 Anthropic hackathon exists on lablab.ai as of May 24. Monitor lablab.ai and anthropic.com for any future announcement.",
       "_submission": "agentmemory v0.2.0 on npm (@mukundakatta/agentmemory); local is v0.3.0 — publish v0.3.0 before submitting"
     },
     {
