@@ -143,7 +143,10 @@
       "deadline": "2026-06-14T23:59:00Z",
       "window_start": "2026-05-01T00:00:00Z",
       "submit_url": "https://devpost.com/c/ai-ml",
-      "status": "active"
+      "status": "active",
+      "_submission": "agent-pipeline — 5-package mukundakatta agent-stack (fit+guard+vet+cast+snap) wired into a research agent. 16 tests, offline stub mode.",
+      "_repo": "https://github.com/MukundaKatta/agent-pipeline",
+      "_note": "Needs Devpost project creation + submit before June 14."
     },
     {
       "key": "international-ai-agents",
